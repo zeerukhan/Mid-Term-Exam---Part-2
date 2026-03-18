@@ -1,0 +1,155 @@
+/* 
+  - I chose a soft green background to match the Evergreen branding
+  - Sans-serif font to keep it clean and readable
+*/
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f3f7f2;
+  margin: 0;
+  padding: 0;
+  color: #1f2b1f;
+}
+
+/* I am going to center the main content and limit the width so lines are easy to read */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/*
+  Header styling
+  - Dark green bar across the top for a strong brand identity
+  - I centered everything so the logo and text feel balanced
+*/
+.site-header {
+  background-color: #2f5930;
+  color: #ffffff;
+  text-align: center;
+  padding: 24px 20px;
+}
+
+/* 
+  Logo
+  - Reduced size so it supports the title instead of overpowering it
+  - Circle shape with white border to look like a badge
+*/
+.logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+/* Slightly larger font for the main title to make it stand out */
+.site-header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+}
+
+/* Sub-title is smaller and lighter so it doesn’t compete with the title */
+.site-header h2 {
+  margin-top: 6px;
+  font-size: 1.05rem;
+  font-weight: normal;
+}
+
+/*
+  Photo strip
+*/
+.photo-strip {
+  display: block;
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* 
+  Cafe photos
+  -  Using Limited width so they don't stretch the layout
+  - I have Centered with margin as auto
+*/
+.cafe-photo {
+  max-width: 50%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+  margin: 10px auto;
+  display: block;
+}
+
+/* Menu sections */
+.menu-section {
+  margin-top: 30px;
+}
+
+/* Section titles have a consistent size for hierarchy */
+.section-title {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+/*
+  Table styling
+  - The table is the main content, so it spans full width
+  - border-collapse removes double borders between cells
+*/
+.menu-table {
+  width: 100%;
+  height: auto;
+  border-collapse: collapse;
+  margin: 0 auto 30px auto;
+  background-color: #ffffff;
+}
+
+/* Basic cell styling for readability */
+.menu-table th,
+.menu-table td {
+  border: 1px solid #c4d4c4;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+/* Header row: dark green background to echo the header bar */
+.menu-table thead th {
+  background-color: #3e7840;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Striped rows make it easier to track across the table */
+.menu-table tbody tr:nth-child(odd) {
+  background-color: #f0f7f0;
+}
+
+.menu-table tbody tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+/* Adding hover effect */
+.menu-table tbody tr:hover {
+  background-color: #e1f1e1;
+}
+
+.menu-table td:last-child,
+.menu-table th:last-child {
+  text-align: right;
+}
+
+/*
+  Footer styling
+  - I am using light border on top to separate it from the menu
+  - Centered text so it matches the header style
+*/
+.site-footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #444444;
+  padding: 15px 10px 25px 10px;
+  margin-top: 20px;
+  border-top: 1px solid #c4d4c4;
+}

@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evergreen Café – Menu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER SECTION
+  This will include the branding/logo and also mention that it is a student-run venture -->
+  <header class="site-header">
+    <!-- I cropped the logo so it looks balanced inside the header bar -->
+    <img src="evergreen-logo.png" alt="Evergreen Café Logo" class="logo">
+    <h1>Evergreen Café</h1>
+    <h2>Designed by Students, Run by Students &amp; For the Students!</h2>
+  </header>
+
+  <!--
+    MAIN CONTENT - Each category uses its own <section> for easier styling -->
+  <main>
+
+    <!--
+      CAMPUS & CAFE PHOTOS
+      I added these two images to show what Evergreen Café
+      looks like from the outside and inside, to make the
+      menu page feel more welcoming and real.
+    -->
+    <section class="photo-strip">
+      <!-- Outside view of Evergreen Café -->
+      <img src="Evergreen-cafe-outside-scaled.jpg"
+           alt="Outside view of Evergreen Café with patio seating"
+           class="cafe-photo">
+
+      <!-- Inside counter + menu boards -->
+      <img src="Evergreen-Cafe-Front-Img.jpg"
+           alt="Inside Evergreen Café with counter and menu boards"
+           class="cafe-photo">
+    </section>
+
+    <!--
+      HOT DRINKS TABLE
+      - Table columns includes Item, Description, Size, Price
+      - I use rowspan so the item name and description appear once,
+        and each size (S/M/L) gets its own row with a different price.
+    -->
+    <section class="menu-section">
+      <h3 class="section-title"> Hot Drinks</h3>
+      <table class="menu-table">
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Description</th>
+            <th>Size</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody>
+
+          <!-- Fresh Brewed Coffee -->
+          <tr>
+            <!-- rowspan groups the three sizes under one item name -->
+            <td rowspan="3">Fresh Brewed Coffee</td>
+            <td rowspan="3">Freshly brewed house coffee</td>
+            <td>S</td>
+            <td>$2.30</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$2.75</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$3.00</td>
+          </tr>
+
+          <!-- Americano -->
+          <tr>
+            <td rowspan="3">Americano</td>
+            <td rowspan="3">Espresso with hot water</td>
+            <td>S</td>
+            <td>$2.90</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$3.30</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$3.50</td>
+          </tr>
+
+          <!-- Cappuccino / Latte share the same prices on the board -->
+          <tr>
+            <td rowspan="3">Cappuccino / Latte</td>
+            <td rowspan="3">Espresso with steamed milk and foam</td>
+            <td>S</td>
+            <td>$3.50</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$4.25</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$4.55</td>
+          </tr>
+
+          <!-- Flat White -->
+          <tr>
+            <td rowspan="3">Flat White</td>
+            <td rowspan="3">Velvety espresso with steamed milk</td>
+            <td>S</td>
+            <td>$3.65</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$4.25</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$4.55</td>
+          </tr>
+
+          <!-- Chai Latte -->
+          <tr>
+            <td rowspan="3">Chai Latte</td>
+            <td rowspan="3">Spiced chai with steamed milk</td>
+            <td>S</td>
+            <td>$4.25</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$4.50</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$4.75</td>
+          </tr>
+
+          <!-- Caramel Macchiato -->
+          <tr>
+            <td rowspan="3">Caramel Macchiato</td>
+            <td rowspan="3">Espresso, vanilla, milk, caramel drizzle</td>
+            <td>S</td>
+            <td>$4.25</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$4.75</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$5.00</td>
+          </tr>
+
+          <!-- Salted Caramel Mocha Latte -->
+          <tr>
+            <td rowspan="3">Salted Caramel Mocha Latte</td>
+            <td rowspan="3">Mocha with salted caramel flavor</td>
+            <td>S</td>
+            <td>$4.25</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$4.75</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$5.00</td>
+          </tr>
+
+          <!-- Raspberry Mocha Latte -->
+          <tr>
+            <td rowspan="3">Raspberry Mocha Latte</td>
+            <td rowspan="3">Mocha with raspberry flavor</td>
+            <td>S</td>
+            <td>$4.25</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$4.75</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$5.00</td>
+          </tr>
+
+          <!-- Herbal Tea -->
+          <tr>
+            <td rowspan="3">Herbal Tea</td>
+            <td rowspan="3">Assorted herbal blends</td>
+            <td>S</td>
+            <td>$2.00</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$2.50</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$2.75</td>
+          </tr>
+
+          <!-- Hot Chocolate -->
+          <tr>
+            <td rowspan="3">Hot Chocolate</td>
+            <td rowspan="3">Rich chocolate with steamed milk</td>
+            <td>S</td>
+            <td>$2.80</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$3.25</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$3.50</td>
+          </tr>
+
+          <!-- The espresso shots use custom size labels -->
+          <tr>
+            <td>Solo Espresso</td>
+            <td>Single shot of espresso</td>
+            <td>Solo</td>
+            <td>$2.00</td>
+          </tr>
+
+          <tr>
+            <td>Doppio Espresso</td>
+            <td>Double shot of espresso</td>
+            <td>Doppio</td>
+            <td>$2.50</td>
+          </tr>
+
+          <!-- Flavored Steamed Milk -->
+          <tr>
+            <td rowspan="3">Flavored Steamer</td>
+            <td rowspan="3">Steamed milk with flavored syrup</td>
+            <td>S</td>
+            <td>$2.75</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$3.00</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$3.25</td>
+          </tr>
+
+          <!-- Flavored Latte -->
+          <tr>
+            <td rowspan="3">Flavored Latte</td>
+            <td rowspan="3">Latte with flavored syrup</td>
+            <td>S</td>
+            <td>$4.00</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$4.50</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$4.75</td>
+          </tr>
+
+          <!-- Flavored Coffee -->
+          <tr>
+            <td rowspan="3">Flavored Coffee</td>
+            <td rowspan="3">Fresh brewed coffee with flavor</td>
+            <td>S</td>
+            <td>$3.00</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$3.50</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$3.75</td>
+          </tr>
+
+        </tbody>
+      </table>
+    </section>
+
+    <!--
+      ICED DRINKS TABLE
+      - Same structure as hot drinks
+    -->
+    <section class="menu-section">
+      <h3 class="section-title"> Iced Drinks</h3>
+      <table class="menu-table">
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Description</th>
+            <th>Size</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody>
+
+          <!-- Iced Coffee -->
+          <tr>
+            <td rowspan="3">Iced Coffee</td>
+            <td rowspan="3">Chilled brewed coffee over ice</td>
+            <td>S</td>
+            <td>$2.35</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$2.80</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$3.25</td>
+          </tr>
+
+          <!-- Iced Americano -->
+          <tr>
+            <td rowspan="3">Iced Americano</td>
+            <td rowspan="3">Espresso and cold water over ice</td>
+            <td>S</td>
+            <td>$3.25</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$3.50</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$3.75</td>
+          </tr>
+
+          <!-- Iced Latte -->
+          <tr>
+            <td rowspan="3">Iced Latte</td>
+            <td rowspan="3">Espresso with cold milk over ice</td>
+            <td>S</td>
+            <td>$3.75</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$4.25</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$4.75</td>
+          </tr>
+
+          <!-- Iced Salted Caramel Mocha -->
+          <tr>
+            <td rowspan="3">Iced Salted Caramel Mocha</td>
+            <td rowspan="3">Mocha with salted caramel over ice</td>
+            <td>S</td>
+            <td>$4.50</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$5.00</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$5.25</td>
+          </tr>
+
+          <!-- Iced Chai Latte -->
+          <tr>
+            <td rowspan="3">Iced Chai Latte</td>
+            <td rowspan="3">Spiced chai with milk over ice</td>
+            <td>S</td>
+            <td>$4.25</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$4.75</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$5.00</td>
+          </tr>
+
+          <!-- Iced Caramel Macchiato -->
+          <tr>
+            <td rowspan="3">Iced Caramel Macchiato</td>
+            <td rowspan="3">Layered espresso, milk &amp; caramel</td>
+            <td>S</td>
+            <td>$4.50</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$5.00</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$5.25</td>
+          </tr>
+
+          <!-- Iced Herbal Tea -->
+          <tr>
+            <td rowspan="3">Iced Herbal Tea</td>
+            <td rowspan="3">Black, Zen, or Passion over ice</td>
+            <td>S</td>
+            <td>$2.25</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$2.75</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$3.25</td>
+          </tr>
+
+          <!-- Iced Doppio: single medium price on the board -->
+          <tr>
+            <td>Iced Doppio</td>
+            <td>Double espresso over ice</td>
+            <td>M</td>
+            <td>$3.50</td>
+          </tr>
+
+          <!-- Iced Flavored Latte -->
+          <tr>
+            <td rowspan="3">Iced Flavored Latte</td>
+            <td rowspan="3">Iced latte with flavored syrup</td>
+            <td>S</td>
+            <td>$4.25</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$4.75</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$5.00</td>
+          </tr>
+
+          <!-- Iced Flavored Coffee -->
+          <tr>
+            <td rowspan="3">Iced Flavored Coffee</td>
+            <td rowspan="3">Iced coffee with flavor</td>
+            <td>S</td>
+            <td>$3.10</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>$3.55</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>$4.00</td>
+          </tr>
+
+        </tbody>
+      </table>
+    </section>
+
+    <!-- FRAPPUCCINO TABLE -->
+    <section class="menu-section">
+      <h3 class="section-title"> Frappuccino</h3>
+      <table class="menu-table">
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Description</th>
+            <th>Size</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Frappuccino</td>
+            <td>
+              Blended coffee drink – Coffee, Caramel, Java Chip,
+              Double Chocolate, Mocha, or Vanilla Bean
+            </td>
+            <td>One Size</td>
+            <td>$5.00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <!-- FOOTER - Gives practical info about payment options, location, and hours. -->
+  <footer class="site-footer">
+    <p><strong>Hours:</strong> Monday – Sunday &nbsp;|&nbsp; 9:00 AM – 1:00 PM &amp; 6:30 PM – 11:00 PM</p>
+    <p>Located in the lower level of Gordinier Hall, Millersville University</p>
+    <p>Accepts: Meal Plan &bull; Marauder Gold &bull; Credit Card &bull; Cash</p>
+    <p>&copy; Evergreen Café 2026</p>
+  </footer>
+
+</body>
+</html>
